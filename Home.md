@@ -2,6 +2,8 @@
 
 Weather data integration and analysis tools supporting thermal performance modeling and climate analysis in BIM and CAD systems.
 
+* **Target Framework:** `netstandard2.0`
+
 The weather data library of the DiGi ecosystem. It provides lightweight, serializable domain models for hourly meteorological data: an indexed `Weather` container and per-hour `WeatherRecord` measurements (temperature, humidity, pressure, radiation, illuminance, wind, sky cover, and more). Built on the DiGi.Core `SerializableObject` pattern, every model supports JSON persistence, cloning, and polymorphic deserialization, and targets .NET Standard 2.0.
 
 ## 📦 API Reference
