@@ -1,5 +1,3 @@
-# DiGi.Weather Wiki
-
 Weather data integration and analysis tools supporting thermal performance modeling and climate analysis in BIM and CAD systems.
 
 * **Target Framework:** `netstandard2.0`
