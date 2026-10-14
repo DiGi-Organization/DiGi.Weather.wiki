@@ -11,7 +11,7 @@ The weather data library of the DiGi ecosystem. It provides lightweight, seriali
 *The API pages are regenerated from XML documentation and synced to this wiki automatically on every push to `main`.*
 
 ### 🔗 Dependencies
-*   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
+*   [DiGi.Core](https://github.com/DiGi-Organization/DiGi.Core/wiki)
 
 ---
 
